@@ -32,10 +32,10 @@ public class Blog {
     @Column(name = "slug_fr", nullable = false, unique = true)
     private String slugFr;
 
-    @Column(name = "excerpt_en")
+    @Column(name = "excerpt_en", columnDefinition = "TEXT")
     private String excerptEn;
 
-    @Column(name = "excerpt_fr")
+    @Column(name = "excerpt_fr", columnDefinition = "TEXT")
     private String excerptFr;
 
     @Column(name = "content_en", columnDefinition = "TEXT")
